@@ -1,0 +1,116 @@
+[
+  {
+    "source": "D:\\BROKENDOWNLOADER\\investigacion\\INFORME-REA-IDM.md",
+    "sha256": "24b810b759d8b31d9901a8726422323002475103ce06b852cdb7026425d3d5b6",
+    "lines": 244,
+    "bytes": 26488,
+    "scope": "complete UTF-8 report read; functional observations only; no binary/code/resource reuse",
+    "headings": [
+      "# Investigación de Internet Download Manager 6.42 build 40",
+      "## Resultado y alcance",
+      "## Lectura de la evidencia",
+      "## Identidad de los dos archivos",
+      "### El archivo `.reg`",
+      "## Método: REA por MCP y análisis complementario",
+      "### Extracción del contenedor",
+      "## Tecnología y arquitectura",
+      "### Plataforma y herramientas de compilación",
+      "### Componentes y responsabilidades",
+      "### Dependencias de la aplicación principal",
+      "### Modelo funcional de la arquitectura",
+      "## Interfaces y comportamientos disponibles",
+      "### Interfaz de usuario distribuida",
+      "### COM",
+      "### Navegadores y protocolo de mensajes",
+      "### Línea de comandos",
+      "## Flujos de trabajo y operaciones",
+      "## Estructuras de datos y persistencia",
+      "### Análisis nativo mediante REA/Ghidra",
+      "## Implicaciones para el programa nuevo",
+      "## Cobertura y siguientes comprobaciones",
+      "## Archivos de entrega"
+    ]
+  },
+  {
+    "source": "D:\\BROKENDOWNLOADER\\investigacion\\hallazgos-pe.md",
+    "sha256": "f624048b346adfd0d904269956f2655eec6c0da2d40abbddd7e2f5b5a83ff6d2",
+    "lines": 159,
+    "bytes": 17378,
+    "scope": "complete UTF-8 report read; functional observations only; no binary/code/resource reuse",
+    "headings": [
+      "# Inspección estática de PE y extracción del instalador",
+      "## Procedencia y cobertura",
+      "## Extracción reproducible sin instalar",
+      "## Tecnología y arquitectura de plataforma",
+      "## Módulos y dependencias",
+      "## Interfaces estáticas recuperadas",
+      "## Clases y estructuras de datos: qué se recuperó realmente",
+      "## Persistencia y operaciones: evidencias para seguir con REA",
+      "## Validación y cuestiones abiertas"
+    ]
+  },
+  {
+    "source": "D:\\BROKENDOWNLOADER\\investigacion\\hallazgos-interfaces.md",
+    "sha256": "1546cb49e4be6e4e4c9b35096ceff55b43cca353fa263f353b327c09ff13a850",
+    "lines": 178,
+    "bytes": 15924,
+    "scope": "complete UTF-8 report read; functional observations only; no binary/code/resource reuse",
+    "headings": [
+      "# Interfaces y flujos: evidencia estática complementaria",
+      "## Método y localizadores",
+      "## Escala de certeza",
+      "## Navegadores: componentes y límites",
+      "### Serialización recuperada",
+      "### Entradas de descarga y datos transportados",
+      "### Integración heredada",
+      "## COM: contrato efectivamente declarado en la TLB",
+      "## Línea de comandos documentada",
+      "## Flujos funcionales documentados",
+      "### Grabber",
+      "## Estructuras de datos y persistencia respaldadas",
+      "## Pendientes explícitos"
+    ]
+  },
+  {
+    "source": "D:\\BROKENDOWNLOADER\\investigacion\\hallazgos-persistencia.md",
+    "sha256": "0d2621022e2bd27295f3b211424c2e30110ec5e379f203b6bdadb10e5808055f",
+    "lines": 84,
+    "bytes": 12760,
+    "scope": "complete UTF-8 report read; functional observations only; no binary/code/resource reuse",
+    "headings": [
+      "# Persistencia y estructuras de datos: IDM 6.42 build 40",
+      "## Identidad, alcance y evidencia",
+      "## Hallazgos comprobados en los bytes y el código estático",
+      "## Modelo inferido y comportamientos declarados",
+      "## El segundo archivo aportado: `.reg`",
+      "## Preguntas pendientes",
+      "## Propuesta para el programa nuevo — diseño propio"
+    ]
+  },
+  {
+    "source": "D:\\BROKENDOWNLOADER\\investigacion\\hallazgos-nativos-rea.md",
+    "sha256": "7bc5eb339ac866826aaf55c5baaab5cb0975ea9c2894b3f220c98560a74044e1",
+    "lines": 173,
+    "bytes": 15809,
+    "scope": "complete UTF-8 report read; functional observations only; no binary/code/resource reuse",
+    "headings": [
+      "# Funciones nativas: evidencia REA por MCP",
+      "## Objetivos, alcance y cobertura",
+      "## Límites de interpretación",
+      "## Aplicación principal: HTTP y transferencia",
+      "### Construcción y envío de solicitudes",
+      "### Interpretación de cabeceras",
+      "## Aplicación principal: recuperación y estado parcial",
+      "### Lista de segmentos",
+      "### Offsets de objeto observados",
+      "### Directorios temporales",
+      "### Cola y archivos de scheduler",
+      "## Host de Native Messaging",
+      "### Canal y coordinación de E/S",
+      "### Framing y transformación de cadenas",
+      "### Inicio mediante COM y correlación con la TLB",
+      "### Mensaje inicial de identificación",
+      "## Resultados que siguen abiertos"
+    ]
+  }
+]
